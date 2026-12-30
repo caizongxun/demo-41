@@ -1,0 +1,59 @@
+/* Cloverpatch Early Years — Design Tokens & 3 Persistent Storybook Themes */
+
+:root,
+[data-theme="sunlit-butter"] {
+  --bg: #FFFBF2;
+  --surface: #F6EFE0;
+  --card: #FFFFFF;
+  --ink: #222923;
+  --muted: #566057;
+  --border: #E2D7C1;
+  --accent: #2E7D52;
+  --accent-hover: #236240;
+  --accent-soft: #E1F2E8;
+  --accent-fg: #FFFFFF;
+  --warm: #D9821E;
+  --warm-soft: #FDF0DB;
+  --shadow: 0 12px 30px rgba(34, 41, 35, 0.06);
+  --shadow-sm: 0 4px 12px rgba(34, 41, 35, 0.05);
+  --radius-sm: 12px;
+  --radius-md: 20px;
+  --radius-lg: 28px;
+  --font-display: 'Fredoka', 'Trebuchet MS', system-ui, sans-serif;
+  --font-body: 'Lexend', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+[data-theme="sky-chalk"] {
+  --bg: #F3F8FC;
+  --surface: #E4EFF7;
+  --card: #FFFFFF;
+  --ink: #1B2A38;
+  --muted: #4D6070;
+  --border: #C9DCEB;
+  --accent: #276A9C;
+  --accent-hover: #1D527A;
+  --accent-soft: #DDEEFB;
+  --accent-fg: #FFFFFF;
+  --warm: #CC6347;
+  --warm-soft: #FCEAE5;
+  --shadow: 0 12px 30px rgba(27, 42, 56, 0.06);
+  --shadow-sm: 0 4px 12px rgba(27, 42, 56, 0.05);
+}
+
+[data-theme="story-dusk"] {
+  --bg: #161C1A;
+  --surface: #202825;
+  --card: #27312E;
+  --ink: #F5F1E8;
+  --muted: #B2BEB7;
+  --border: #394742;
+  --accent: #F0B354;
+  --accent-hover: #F7C572;
+  --accent-soft: #382E1E;
+  --accent-fg: #161C1A;
+  --warm: #7AC49A;
+  --warm-soft: #1E342A;
+  --shadow: 0 14px 36px rgba(0, 0, 0, 0.36);
+  --shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.25);
+}
